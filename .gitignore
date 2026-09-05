@@ -1,0 +1,10 @@
+target/
+out/
+*.class
+*.jar
+receipt.html
+.classpath
+.project
+.settings/
+.idea/
+*.iml
